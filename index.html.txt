@@ -1,0 +1,443 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Microbiology Internship Portal 2026-27</title>
+
+<style>
+:root {
+  --green: #087443;
+  --dark: #123d31;
+  --blue: #1769aa;
+  --light: #f3f8f5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: #25352f;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(120deg, #075d3c, #16865c);
+  color: white;
+  padding: 25px 7%;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+  background: white;
+  color: var(--green);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+header h1 {
+  font-size: 27px;
+}
+
+header p {
+  opacity: .9;
+}
+
+nav {
+  background: var(--dark);
+  padding: 14px 7%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #a9e9c6;
+}
+
+.hero {
+  background: linear-gradient(120deg, #e0f2e8, #e6f1fa);
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 36px;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--green);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--dark);
+  margin-bottom: 30px;
+  font-size: 27px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+  border-top: 4px solid var(--green);
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+
+.card h3 {
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.form-number {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--blue);
+}
+
+.notice {
+  background: #fff7df;
+  border-left: 5px solid #e5a51b;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.notice h3 {
+  color: #805a08;
+  margin-bottom: 8px;
+}
+
+.gujarati {
+  color: #53645b;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.steps li {
+  list-style: none;
+  background: white;
+  padding: 17px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border-left: 4px solid var(--blue);
+}
+
+.steps li::before {
+  counter-increment: step;
+  content: counter(step) ". ";
+  color: var(--green);
+  font-weight: bold;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 14px;
+}
+
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+}
+
+@media(max-width:600px) {
+  header h1 {font-size: 20px;}
+  .hero h2 {font-size: 27px;}
+  nav {gap: 14px;}
+  nav a {font-size: 13px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="header-content">
+    <div class="logo">MB</div>
+    <div>
+      <h1>MICROBIOLOGY INTERNSHIP PORTAL</h1>
+      <p>M. B. Patel Science College, Anand</p>
+      <p>Academic Year 2026–2027</p>
+    </div>
+  </div>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#application">Application</a>
+  <a href="#permission">After Permission</a>
+  <a href="#completion">Completion</a>
+  <a href="#instructions">Instructions</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>Welcome to Internship Portal</h2>
+  <p>
+    A dedicated platform for B.Sc. Microbiology students
+    to access internship application forms, permission
+    documents, guidelines and completion requirements.
+  </p>
+  <span class="tag">Internship Programme 2026–27</span>
+</section>
+
+<section class="container" id="application">
+  <h2 class="section-title">
+    01 | Internship Application
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="form-number">FORM 01</div>
+      <h3>Student Request Letter</h3>
+      <p>Internship request letter to be submitted by the student to the company or institution.</p>
+      <p class="gujarati">
+        વિદ્યાર્થીએ સંસ્થા/કંપનીમાં અરજી કરવાનો નમૂનો.
+        વિદ્યાર્થીએ પોતાની માહિતી ભરી સહી કરીને કંપનીમાં આપવો.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1_jmUJPEVVFGtFmiGEsTLWjX9e0R1L7I0/view"
+      target="_blank">Download Form 1 ↓</a>
+    </div>
+
+    <div class="card">
+      <div class="form-number">FORM 02</div>
+      <h3>College Request Letter</h3>
+      <p>Official request letter from the college to the organization or company.</p>
+      <p class="gujarati">
+        કોલેજ દ્વારા સંસ્થા/કંપનીમાં અરજી સાથે આપવાનો પત્ર.
+        અધ્યાપકની સહી કરાવી Form 1 સાથે જોડવો.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1hyp09em6mXZJql3UKSCBo3juyldpSjkW/view"
+      target="_blank">Download Form 2 ↓</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="container" id="permission">
+  <h2 class="section-title">
+    02 | After Getting Internship Permission
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="form-number">FORM 04</div>
+      <h3>Student Undertaking</h3>
+      <p>Undertaking and consent form by student and parent.</p>
+      <p class="gujarati">
+        વિદ્યાર્થી અને વાલી દ્વારા કોલેજને આપવાનું સંમતિ પત્ર.
+        ઇન્ટર્નશિપ શરૂ કરતાં પહેલાં વિભાગમાં જમા કરાવવું ફરજિયાત છે.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1bhz4deGP4wvV5KJzkDhITDY2ydpnPNON/view"
+      target="_blank">Download Form 4 ↓</a>
+    </div>
+
+    <div class="card">
+      <div class="form-number">FORM 05</div>
+      <h3>Letter to Principal</h3>
+      <p>Letter of intent from the Skill Knowledge Partner / Company to the Principal.</p>
+      <p class="gujarati">
+        ઇન્ટર્નશિપની પરવાનગી આપનાર સંસ્થા/કંપનીએ
+        પ્રિન્સિપાલને આપવાનો પત્ર.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1xcljOybKY21VWL7xKy_DU2CuUWNYdIRd/view"
+      target="_blank">Download Form 5 ↓</a>
+    </div>
+
+    <div class="card">
+      <div class="form-number">FORM 06</div>
+      <h3>Letter to Student</h3>
+      <p>Letter of intent issued by the company or institution to the student.</p>
+      <p class="gujarati">
+        ઇન્ટર્નશિપની પરવાનગી આપનાર સંસ્થા/કંપનીએ
+        વિદ્યાર્થીને આપવાનો પત્ર.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1lZ5mzzSyMxIXU7S7amrhAr3zJnd2bLj7/view"
+      target="_blank">Download Form 6 ↓</a>
+    </div>
+
+  </div>
+
+  <div class="notice">
+    <h3>Important Submission Deadline</h3>
+    <p>Forms 5 and 6 must be submitted to the department before 26 October 2026, as specified in the original portal.</p>
+  </div>
+</section>
+
+<section class="container" id="completion">
+  <h2 class="section-title">
+    03 | After Completion of Internship
+  </h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="form-number">FORM 07</div>
+      <h3>Internship Completion Certificate</h3>
+      <p>Certificate issued by the organization after successful completion of internship, including grading.</p>
+      <p class="gujarati">
+        ઇન્ટર્નશિપ પૂર્ણ કર્યાનું પ્રમાણપત્ર.
+        ગ્રેડિંગ સાથેનું પ્રમાણપત્ર ફરજિયાત છે.
+      </p>
+      <a class="btn"
+      href="https://drive.google.com/file/d/1CCk9e9GYG3jJp9ARvtI4MuegN69orcjY/view"
+      target="_blank">Download Form 7 ↓</a>
+    </div>
+
+    <div class="card">
+      <div class="form-number">INTERNSHIP REPORT</div>
+      <h3>Internship Report Sample</h3>
+      <p>Detailed report of internship work, training activities and learning outcomes.</p>
+      <p class="gujarati">
+        ઇન્ટર્નશિપ પૂર્ણ થયાનો વિગતવાર રિપોર્ટ
+        વિભાગમાં જમા કરાવવો.
+      </p>
+      <a class="btn"
+      href="https://docs.google.com/document/d/1LtNSAp1PJ-fgjwXXILDrLjeLIIKpTVUd/edit"
+      target="_blank">View Report Sample ↓</a>
+    </div>
+
+  </div>
+
+  <div class="notice">
+    <h3>Final Report Submission</h3>
+    <p>Submit the detailed internship report to the department by 15 December 2026, as specified in the original portal.</p>
+  </div>
+</section>
+
+<section class="container" id="instructions">
+  <h2 class="section-title">
+    04 | Important Instructions
+  </h2>
+
+  <ol class="steps">
+    <li>Download Form 1 and fill in all required student details.</li>
+    <li>Submit Form 1 along with Form 2 to the internship organization.</li>
+    <li>After receiving permission, complete Forms 4, 5 and 6 as applicable.</li>
+    <li>Submit the required undertaking and permission documents to the department.</li>
+    <li>Complete the internship and obtain the completion certificate with grading.</li>
+    <li>Prepare the detailed internship report and submit it by the prescribed deadline.</li>
+  </ol>
+</section>
+
+<footer>
+  <h3>Department of Microbiology</h3>
+  <p>M. B. Patel Science College, Anand, Gujarat</p>
+  <p>Internship Programme | Academic Year 2026–27</p>
+  <p>© 2026–27 Department of Microbiology</p>
+</footer>
+
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  ↑
+</button>
+
+<script>
+window.addEventListener("scroll", function() {
+  document.getElementById("topBtn").style.display =
+    window.scrollY > 300 ? "block" : "none";
+});
+</script>
+
+</body>
+</html>

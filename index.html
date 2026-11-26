@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 26.8.2.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;UTF-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+&lt;title&gt;Microbiology Internship Portal 2026-27&lt;/title&gt;
+
+&lt;style&gt;
+:root {
+  --green: #087443;
+  --dark: #123d31;
+  --blue: #1769aa;
+  --light: #f3f8f5;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: #25352f;
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(120deg, #075d3c, #16865c);
+  color: white;
+  padding: 25px 7%;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 75px;
+  height: 75px;
+  background: white;
+  color: var(--green);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  font-weight: bold;
+}
+
+header h1 {
+  font-size: 27px;
+}
+
+header p {
+  opacity: .9;
+}
+
+nav {
+  background: var(--dark);
+  padding: 14px 7%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #a9e9c6;
+}
+
+.hero {
+  background: linear-gradient(120deg, #e0f2e8, #e6f1fa);
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 36px;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.hero p {
+  max-width: 750px;
+  margin: auto;
+  font-size: 17px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 20px;
+  background: var(--green);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--dark);
+  margin-bottom: 30px;
+  font-size: 27px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 13px;
+  box-shadow: 0 4px 15px rgba(0,0,0,.06);
+  border-top: 4px solid var(--green);
+  transition: .25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,.1);
+}
+
+.card h3 {
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.form-number {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: var(--green);
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--blue);
+}
+
+.notice {
+  background: #fff7df;
+  border-left: 5px solid #e5a51b;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 5px;
+}
+
+.notice h3 {
+  color: #805a08;
+  margin-bottom: 8px;
+}
+
+.gujarati {
+  color: #53645b;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.steps {
+  counter-reset: step;
+}
+
+.steps li {
+  list-style: none;
+  background: white;
+  padding: 17px;
+  margin: 12px 0;
+  border-radius: 8px;
+  border-left: 4px solid var(--blue);
+}
+
+.steps li::before {
+  counter-increment: step;
+  content: counter(step) &quot;. &quot;;
+  color: var(--green);
+  font-weight: bold;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+}
+
+footer p {
+  margin: 5px;
+  font-size: 14px;
+}
+
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: none;
+}
+
+@media(max-width:600px) {
+  header h1 {font-size: 20px;}
+  .hero h2 {font-size: 27px;}
+  nav {gap: 14px;}
+  nav a {font-size: 13px;}
+}
+&lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body&gt;
+
+&lt;header&gt;
+  &lt;div class=&quot;header-content&quot;&gt;
+    &lt;div class=&quot;logo&quot;&gt;MB&lt;/div&gt;
+    &lt;div&gt;
+      &lt;h1&gt;MICROBIOLOGY INTERNSHIP PORTAL&lt;/h1&gt;
+      &lt;p&gt;M. B. Patel Science College, Anand&lt;/p&gt;
+      &lt;p&gt;Academic Year 2026–2027&lt;/p&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/header&gt;
+
+&lt;nav&gt;
+  &lt;a href=&quot;#home&quot;&gt;Home&lt;/a&gt;
+  &lt;a href=&quot;#application&quot;&gt;Application&lt;/a&gt;
+  &lt;a href=&quot;#permission&quot;&gt;After Permission&lt;/a&gt;
+  &lt;a href=&quot;#completion&quot;&gt;Completion&lt;/a&gt;
+  &lt;a href=&quot;#instructions&quot;&gt;Instructions&lt;/a&gt;
+&lt;/nav&gt;
+
+&lt;section class=&quot;hero&quot; id=&quot;home&quot;&gt;
+  &lt;h2&gt;Welcome to Internship Portal&lt;/h2&gt;
+  &lt;p&gt;
+    A dedicated platform for B.Sc. Microbiology students
+    to access internship application forms, permission
+    documents, guidelines and completion requirements.
+  &lt;/p&gt;
+  &lt;span class=&quot;tag&quot;&gt;Internship Programme 2026–27&lt;/span&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;container&quot; id=&quot;application&quot;&gt;
+  &lt;h2 class=&quot;section-title&quot;&gt;
+    01 | Internship Application
+  &lt;/h2&gt;
+
+  &lt;div class=&quot;cards&quot;&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 01&lt;/div&gt;
+      &lt;h3&gt;Student Request Letter&lt;/h3&gt;
+      &lt;p&gt;Internship request letter to be submitted by the student to the company or institution.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        વિદ્યાર્થીએ સંસ્થા</span>/<span lang="hi-IN">કંપનીમાં અરજી કરવાનો નમૂનો</span>.
+<span lang="hi-IN">        વિદ્યાર્થીએ પોતાની માહિતી ભરી સહી કરીને કંપનીમાં આપવો</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1_jmUJPEVVFGtFmiGEsTLWjX9e0R1L7I0/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 1 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 02&lt;/div&gt;
+      &lt;h3&gt;College Request Letter&lt;/h3&gt;
+      &lt;p&gt;Official request letter from the college to the organization or company.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        કોલેજ દ્વારા સંસ્થા</span>/<span lang="hi-IN">કંપનીમાં અરજી સાથે આપવાનો પત્ર</span>.
+<span lang="hi-IN">        અધ્યાપકની સહી કરાવી </span>Form 1 <span lang="hi-IN">સાથે જોડવો</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1hyp09em6mXZJql3UKSCBo3juyldpSjkW/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 2 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;container&quot; id=&quot;permission&quot;&gt;
+  &lt;h2 class=&quot;section-title&quot;&gt;
+    02 | After Getting Internship Permission
+  &lt;/h2&gt;
+
+  &lt;div class=&quot;cards&quot;&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 04&lt;/div&gt;
+      &lt;h3&gt;Student Undertaking&lt;/h3&gt;
+      &lt;p&gt;Undertaking and consent form by student and parent.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        વિદ્યાર્થી અને વાલી દ્વારા કોલેજને આપવાનું સંમતિ પત્ર</span>.
+<span lang="hi-IN">        ઇન્ટર્નશિપ શરૂ કરતાં પહેલાં વિભાગમાં જમા કરાવવું ફરજિયાત છે</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1bhz4deGP4wvV5KJzkDhITDY2ydpnPNON/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 4 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 05&lt;/div&gt;
+      &lt;h3&gt;Letter to Principal&lt;/h3&gt;
+      &lt;p&gt;Letter of intent from the Skill Knowledge Partner / Company to the Principal.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        ઇન્ટર્નશિપની પરવાનગી આપનાર સંસ્થા</span>/<span lang="hi-IN">કંપનીએ</span>
+<span lang="hi-IN">        પ્રિન્સિપાલને આપવાનો પત્ર</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1xcljOybKY21VWL7xKy_DU2CuUWNYdIRd/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 5 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 06&lt;/div&gt;
+      &lt;h3&gt;Letter to Student&lt;/h3&gt;
+      &lt;p&gt;Letter of intent issued by the company or institution to the student.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        ઇન્ટર્નશિપની પરવાનગી આપનાર સંસ્થા</span>/<span lang="hi-IN">કંપનીએ</span>
+<span lang="hi-IN">        વિદ્યાર્થીને આપવાનો પત્ર</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1lZ5mzzSyMxIXU7S7amrhAr3zJnd2bLj7/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 6 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+
+  &lt;div class=&quot;notice&quot;&gt;
+    &lt;h3&gt;Important Submission Deadline&lt;/h3&gt;
+    &lt;p&gt;Forms 5 and 6 must be submitted to the department before 26 October 2026, as specified in the original portal.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;container&quot; id=&quot;completion&quot;&gt;
+  &lt;h2 class=&quot;section-title&quot;&gt;
+    03 | After Completion of Internship
+  &lt;/h2&gt;
+
+  &lt;div class=&quot;cards&quot;&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;FORM 07&lt;/div&gt;
+      &lt;h3&gt;Internship Completion Certificate&lt;/h3&gt;
+      &lt;p&gt;Certificate issued by the organization after successful completion of internship, including grading.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        ઇન્ટર્નશિપ પૂર્ણ કર્યાનું પ્રમાણપત્ર</span>.
+<span lang="hi-IN">        ગ્રેડિંગ સાથેનું પ્રમાણપત્ર ફરજિયાત છે</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://drive.google.com/file/d/1CCk9e9GYG3jJp9ARvtI4MuegN69orcjY/view&quot;
+      target=&quot;_blank&quot;&gt;Download Form 7 ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+    &lt;div class=&quot;card&quot;&gt;
+      &lt;div class=&quot;form-number&quot;&gt;INTERNSHIP REPORT&lt;/div&gt;
+      &lt;h3&gt;Internship Report Sample&lt;/h3&gt;
+      &lt;p&gt;Detailed report of internship work, training activities and learning outcomes.&lt;/p&gt;
+      &lt;p class=&quot;gujarati&quot;&gt;
+<span lang="hi-IN">        ઇન્ટર્નશિપ પૂર્ણ થયાનો વિગતવાર રિપોર્ટ</span>
+<span lang="hi-IN">        વિભાગમાં જમા કરાવવો</span>.
+      &lt;/p&gt;
+      &lt;a class=&quot;btn&quot;
+      href=&quot;https://docs.google.com/document/d/1LtNSAp1PJ-fgjwXXILDrLjeLIIKpTVUd/edit&quot;
+      target=&quot;_blank&quot;&gt;View Report Sample ↓&lt;/a&gt;
+    &lt;/div&gt;
+
+  &lt;/div&gt;
+
+  &lt;div class=&quot;notice&quot;&gt;
+    &lt;h3&gt;Final Report Submission&lt;/h3&gt;
+    &lt;p&gt;Submit the detailed internship report to the department by 15 December 2026, as specified in the original portal.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/section&gt;
+
+&lt;section class=&quot;container&quot; id=&quot;instructions&quot;&gt;
+  &lt;h2 class=&quot;section-title&quot;&gt;
+    04 | Important Instructions
+  &lt;/h2&gt;
+
+  &lt;ol class=&quot;steps&quot;&gt;
+    &lt;li&gt;Download Form 1 and fill in all required student details.&lt;/li&gt;
+    &lt;li&gt;Submit Form 1 along with Form 2 to the internship organization.&lt;/li&gt;
+    &lt;li&gt;After receiving permission, complete Forms 4, 5 and 6 as applicable.&lt;/li&gt;
+    &lt;li&gt;Submit the required undertaking and permission documents to the department.&lt;/li&gt;
+    &lt;li&gt;Complete the internship and obtain the completion certificate with grading.&lt;/li&gt;
+    &lt;li&gt;Prepare the detailed internship report and submit it by the prescribed deadline.&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/section&gt;
+
+&lt;footer&gt;
+  &lt;h3&gt;Department of Microbiology&lt;/h3&gt;
+  &lt;p&gt;M. B. Patel Science College, Anand, Gujarat&lt;/p&gt;
+  &lt;p&gt;Internship Programme | Academic Year 2026–27&lt;/p&gt;
+  &lt;p&gt;© 2026–27 Department of Microbiology&lt;/p&gt;
+&lt;/footer&gt;
+
+&lt;button id=&quot;topBtn&quot; onclick=&quot;window.scrollTo({top:0,behavior:'smooth'})&quot;&gt;
+  ↑
+&lt;/button&gt;
+
+&lt;script&gt;
+window.addEventListener(&quot;scroll&quot;, function() {
+  document.getElementById(&quot;topBtn&quot;).style.display =
+    window.scrollY &gt; 300 ? &quot;block&quot; : &quot;none&quot;;
+});
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
